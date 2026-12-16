@@ -1,0 +1,22 @@
+{
+  "name": "cybergaffer.nodosplugin",
+  "releases": [
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/cybergaffer/NodosPackageIndex/releases/download/cybergaffer.nodosplugin-0.2.0-x86_64-windows/cybergaffer.nodosplugin-0.2.0-x86_64-windows.zip",
+      "plugin_api_version": {
+        "major": 37,
+        "minor": 5,
+        "patch": 0
+      },
+      "release_date": "2026-12-16T01:03:37.870218300+00:00",
+      "dependencies": [
+        {
+          "name": "nos.sys.vulkan",
+          "version": "6.5.7.b688"
+        }
+      ],
+      "platform": "x86_64-windows"
+    }
+  ]
+}
