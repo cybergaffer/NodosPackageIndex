@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "name": "cybergaffer.nodosplugin",
+    "url": "https://raw.githubusercontent.com/cybergaffer/NodosPackageIndex/main/releases/cybergaffer.nodosplugin.json",
+    "vendor": "CyberGaffer",
+    "type": "Plugin"
+  }
+]
